@@ -12,3 +12,4 @@ If you are planning to make a major change in our physical space or in how we op
 [HEP 3](https://github.com/konyahackerspace/heps/blob/main/hep-0003.md) | [Membership Structure](https://github.com/konyahackerspace/heps/blob/main/hep-0003.md) | [@safaorhan](https://github.com/safaorhan) | `Active`
 [HEP 4](https://github.com/konyahackerspace/heps/blob/main/hep-0004.md) | [Introduce Maker Corner](https://github.com/konyahackerspace/heps/blob/main/hep-0004.md) | [@safaorhan](https://github.com/safaorhan) | `Active`
 [HEP 6](https://github.com/konyahackerspace/heps/blob/main/hep-0006.md) | [Install Ceiling Lights](https://github.com/konyahackerspace/heps/blob/main/hep-0006.md) | [@safaorhan](https://github.com/safaorhan) | `Active`
+[HEP 14](https://github.com/konyahackerspace/heps/blob/main/hep-0014.md) | [More Chairs for More Butts](https://github.com/konyahackerspace/heps/blob/main/hep-0014.md) | [@safaorhan](https://github.com/safaorhan) | `Active`
